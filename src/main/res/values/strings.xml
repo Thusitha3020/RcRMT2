@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">BT_Remote</string>
+    <string name="permissions_required">Permissions not granted, handle accordingly</string>
+    <string name="select_a_device">Select a Device</string>
+    <string name="unknown_device">Unknown Device</string>
+    <string name="cancel">Cancel</string>
+    <string name="rc_car_controller">RC Car Controller</string>
+    <string name="professional_remote_control">Bluetooth Remote Control by Thusitha</string>
+    <string name="tap_to_connect">Tap to connect</string>
+    <string name="connect">Connect</string>
+    <string name="directional_controls">DIRECTIONAL CONTROLS</string>
+    <string name="forward">Forward</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+    <string name="backward">Backward</string>
+    <string name="vehicle_controls">VEHICLE CONTROLS</string>
+    <string name="hazard">Hazard</string>
+    <string name="parking">Parking</string>
+    <string name="headlight">Headlight</string>
+    <string name="horn">HORN</string>
+    <string name="movement">Movement</string>
+    <string name="stopped">Stopped</string>
+    <string name="led_mode">LED Mode</string>
+    <string name="auto">Auto</string>
+    <string name="copyright">© 2025-Thusitha_S_Perera All right Reserved</string>
+    <string name="signal_indicators">Signal Indicators</string>
+    <string name="hazard_indicator">Hazard Indicator</string>
+    <string name="headlight_indicator">Headlight Indicator</string>
+    <string name="horn_indicator">Horn Indicator</string>
+    <string name="parking_indicator">Parking Indicator</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+</resources>
